@@ -614,5 +614,5 @@ Happy coding! 🎉
 ---
 
 **Last Updated:** June 2, 2026  
-**Repository:** https://github.com/ShubhamChougale01/org-knowledge-hub  
+**Repository:** https://github.com/shubham-chougale/org-knowledge-hub  
 **Team:** Coditas
