@@ -121,3 +121,12 @@ Thumbs.db
 .nx/
 dist-ssr/
 *.local
+
+# ---- TYPESCRIPT BUILD ARTIFACTS ----
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# ---- LOCAL ENV / VENV / LOG ARTIFACTS ----
+data/venv/
+backend/..verify_server.log
