@@ -12,7 +12,7 @@ An AI-powered knowledge graph system for [Coditas](https://coditas.com) that ans
 
 ```bash
 # Clone & Setup
-git clone https://github.com/ShubhamChougale01/org-knowledge-hub.git
+git clone https://github.com/shubham-chougale/org-knowledge-hub.git
 cd org-knowledge-hub
 
 # Environment Setup
@@ -81,7 +81,7 @@ git --version           # Should be latest stable
 
 ```bash
 # Clone the repo
-git clone https://github.com/ShubhamChougale01/org-knowledge-hub.git
+git clone https://github.com/shubham-chougale/org-knowledge-hub.git
 cd org-knowledge-hub
 
 # Verify you're in the right directory
